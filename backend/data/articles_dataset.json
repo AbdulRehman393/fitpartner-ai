@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "title": "Body Mass Index (BMI): Calculation and Limits",
+    "category": "Body Composition",
+    "content": "For adults age 20 and older, BMI is weight in kilograms divided by height in metres squared. CDC screening categories are underweight below 18.5, healthy weight 18.5 to below 25, overweight 25 to below 30, and obesity 30 or higher; obesity is further grouped as class 1 (30 to below 35), class 2 (35 to below 40), and class 3 (40 or higher). BMI is a screening measure, not a diagnosis, and does not directly measure body fat or describe an individual's health. Interpret it with other context and a qualified health professional.",
+    "source": "https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html"
+  },
+  {
+    "id": 2,
+    "title": "Waist-to-Hip Ratio (WHR)",
+    "category": "Body Composition",
+    "content": "WHR is waist circumference divided by hip circumference, using the same units for both measurements. The WHO expert consultation reviewed measurement methods and population variation; commonly cited public-health cut-points are above 0.90 for men and above 0.85 for women. These are population-level screening references, not individual diagnoses, and interpretation varies with age, sex, ethnicity, measurement protocol, and health context. Measure consistently and seek professional interpretation when needed.",
+    "source": "https://www.who.int/publications/i/item/9789241501491"
+  },
+  {
+    "id": 3,
+    "title": "Historical Body-Type Labels",
+    "category": "Body Composition",
+    "content": "Ectomorph, mesomorph, and endomorph are historical somatotype labels describing aspects of physique. They are not medical diagnoses or fixed biological categories, and they should not be used by themselves to prescribe calories, foods, or exercise. Body composition and performance vary continuously and can change over time. Fitness guidance should be based on a person's goals, experience, preferences, and relevant professional advice rather than a body-type label.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9741484/"
+  },
+  {
+    "id": 4,
+    "title": "Cardiorespiratory Fitness Field Tests",
+    "category": "Fitness Assessment",
+    "content": "Field tests such as a timed step test or Cooper 12-minute run estimate selected aspects of cardiorespiratory performance under a defined protocol. The original Cooper study compared 12-minute field performance with treadmill oxygen-uptake testing in a specific group of Air Force men; its results should not be treated as universal norms for every person. Standardize the course, instructions, timing, and recovery measurement, and compare only with references suited to the same test and population. A field test is not a medical evaluation.",
+    "source": "https://jamanetwork.com/journals/jama/fullarticle/337382"
+  },
+  {
+    "id": 5,
+    "title": "Flexibility and Sit-and-Reach Tests",
+    "category": "Fitness Assessment",
+    "content": "A sit-and-reach test is a field measure of a particular reach movement, commonly used as an indicator of hamstring and lower-back flexibility. It does not measure flexibility at every joint, and results are affected by body proportions and the exact equipment and protocol. A shoulder mobility screen measures a different region. Use a gentle warm-up, move without bouncing, stop if painful, and avoid applying universal score bands unless a validated protocol-specific reference is available.",
+    "source": "https://www.acsm.org/education-resources/books/health-related-physical-fitness-assessment-manual; https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements"
+  },
+  {
+    "id": 6,
+    "title": "Muscular Strength and Endurance Field Tests",
+    "category": "Fitness Assessment",
+    "content": "Push-up, curl-up, plank, squat, and pull-up tests assess performance on specific tasks. A score depends on the movement definition, range of motion, cadence, assistance, equipment, and stopping rules, so results from different protocols are not interchangeable. Record the protocol and units, prioritize controlled technique, and stop for pain, dizziness, or unusual symptoms. Do not treat an unvalidated score band as a diagnosis or universal fitness standard.",
+    "source": "https://www.acsm.org/education-resources/books/health-related-physical-fitness-assessment-manual; https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems"
+  },
+  {
+    "id": 7,
+    "title": "Basal and Resting Metabolic Rate",
+    "category": "Energy and Metabolism",
+    "content": "Basal metabolic rate (BMR) and resting energy expenditure (REE/RMR) describe energy used to support basic body functions at rest under specified measurement conditions. The Mifflin-St Jeor equations predict REE in adults: men, 10 × weight_kg + 6.25 × height_cm − 5 × age_years + 5; women, 10 × weight_kg + 6.25 × height_cm − 5 × age_years − 161. These population-derived equations estimate rather than measure an individual's expenditure. They are not a personal calorie prescription; clinical context and individual variation matter.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/2305711/"
+  },
+  {
+    "id": 8,
+    "title": "Total Daily Energy Expenditure (TDEE)",
+    "category": "Energy and Metabolism",
+    "content": "TDEE is an estimate of total energy used across a day. It includes resting energy expenditure, the thermic effect of food, planned exercise, and non-exercise activity such as walking and daily tasks. Calculator activity multipliers are approximations, not measured facts; actual needs change with body size, activity, health, and time. The NIDDK Body Weight Planner also models changing energy needs rather than assuming a fixed calorie equation works indefinitely.",
+    "source": "https://www.niddk.nih.gov/bwp; https://pubmed.ncbi.nlm.nih.gov/2305711/"
+  },
+  {
+    "id": 9,
+    "title": "Calories and Energy Balance",
+    "category": "Energy and Metabolism",
+    "content": "A food calorie (kilocalorie) is a unit of energy. U.S. nutrition-label calculations commonly use approximate factors of 4 kcal per gram of protein, 4 per gram of carbohydrate, and 9 per gram of fat; real food energy and individual energy use are more complex. Body-weight change is dynamic and depends on intake, expenditure, adaptation, and time. Avoid treating a fixed kcal-per-kilogram rule as a guaranteed prediction or an individualized diet plan.",
+    "source": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/section-101.9; https://www.niddk.nih.gov/bwp"
+  },
+  {
+    "id": 10,
+    "title": "Metabolism: Anabolism and Catabolism",
+    "category": "Energy and Metabolism",
+    "content": "Metabolism is the set of chemical reactions that sustain cells and the body. Anabolic reactions build or store molecules and generally require energy; catabolic reactions break molecules down and release or transfer energy. The processes are connected and regulated rather than simple switches that can be turned on or off by a single food or exercise. This overview is educational and does not diagnose a metabolic condition.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31536296/; https://medlineplus.gov/healthdefinitions/nutritiondefinitions.html"
+  },
+  {
+    "id": 11,
+    "title": "Homeostasis and Energy Regulation",
+    "category": "Physiology",
+    "content": "Homeostasis is the body's regulation of internal conditions through interacting control systems and feedback. Temperature, fluid balance, blood glucose, and energy availability are regulated dynamically rather than held at one exact number. Hunger, hormones, activity, and energy use interact; a simplified calorie equation cannot describe every biological response. This general physiology information is not a treatment guide.",
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK570658/; https://medlineplus.gov/healthdefinitions/nutritiondefinitions.html"
+  },
+  {
+    "id": 12,
+    "title": "Protein and Amino Acids",
+    "category": "Nutrition",
+    "content": "Proteins are built from amino acids and are used in many body structures and functions, including maintaining tissues. Some amino acids are essential and must be obtained from food. Protein sources include animal foods, beans, lentils, peas, soy foods, nuts, seeds, and grains. Protein needs vary with age, health, pregnancy status, and activity; there is no single target that is appropriate for everyone. People with medical conditions or special dietary needs should consult a qualified professional.",
+    "source": "https://medlineplus.gov/dietaryproteins.html; https://medlineplus.gov/healthdefinitions/nutritiondefinitions.html"
+  },
+  {
+    "id": 13,
+    "title": "Carbohydrates, Sugars, Starches, and Fiber",
+    "category": "Nutrition",
+    "content": "Carbohydrates include sugars, starches, and fiber. Digested carbohydrates provide glucose, which cells can use for energy; glucose can also be stored in the liver and muscles. Fiber is a carbohydrate that is not digested in the same way as sugars and starches. Foods containing carbohydrate include grains, fruits, legumes, dairy, and some vegetables. Food quality and individual needs matter; this article does not prescribe a carbohydrate amount.",
+    "source": "https://medlineplus.gov/carbohydrates.html; https://medlineplus.gov/healthdefinitions/nutritiondefinitions.html"
+  },
+  {
+    "id": 14,
+    "title": "Dietary Fats and Fatty Acids",
+    "category": "Nutrition",
+    "content": "Dietary fats provide energy and help the body absorb fat-soluble vitamins. Food fats include saturated and unsaturated fats, with monounsaturated and polyunsaturated fats among the unsaturated types. Common sources include oils, nuts, seeds, fish, dairy, and meats. Nutrition labels commonly use about 9 kcal per gram of fat. The type and amount of fat in a person's diet should be considered within their overall eating pattern and health context; this summary is not a prescribed diet.",
+    "source": "https://medlineplus.gov/dietaryfats.html; https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/section-101.9"
+  },
+  {
+    "id": 15,
+    "title": "Anatomical Position and Major Body Systems",
+    "category": "Anatomy",
+    "content": "Anatomical movement descriptions use a reference position: standing upright, facing forward, with arms at the sides and palms facing forward. The cardiovascular system moves blood through the heart and vessels; the respiratory system exchanges oxygen and carbon dioxide. Skeletal, smooth, and cardiac muscle have different structures and roles. These are basic anatomy terms, not an assessment of an individual's organ function.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements; https://openstax.org/books/anatomy-and-physiology-2e"
+  },
+  {
+    "id": 16,
+    "title": "Joint Actions and Movement Terms",
+    "category": "Anatomy",
+    "content": "Flexion generally decreases the angle at a joint and extension increases it. Abduction moves a limb away from the body's midline and adduction moves it toward the midline. Rotation turns a bone around its axis; circumduction combines several movements in a circular path. Other terms include pronation and supination of the forearm and dorsiflexion and plantar flexion at the ankle. Descriptions depend on the joint and anatomical position.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements"
+  },
+  {
+    "id": 17,
+    "title": "Agonist, Antagonist, and Synergist Muscles",
+    "category": "Anatomy",
+    "content": "For a particular movement, the prime mover is called the agonist. An antagonist produces an opposing action and can also help control movement. Synergists assist or stabilize. Roles depend on the movement being performed: biceps brachii is an agonist for elbow flexion while triceps brachii opposes that action; the roles reverse for elbow extension. A muscle may have different roles in different exercises and phases.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems"
+  },
+  {
+    "id": 18,
+    "title": "Aerobic Training and Weekly Activity Guidance",
+    "category": "Exercise",
+    "content": "Aerobic activity uses large muscle groups rhythmically for sustained movement. The WHO adult guideline recommends 150–300 minutes of moderate-intensity aerobic activity per week, or 75–150 minutes of vigorous-intensity activity, or an equivalent combination; adults should also do muscle-strengthening activity involving major muscle groups on at least two days each week. Any amount is better than none, and people can adapt activity to ability and circumstances. These are population guidelines, not an individual treatment plan.",
+    "source": "https://www.who.int/europe/publications/i/item/9789240014886"
+  },
+  {
+    "id": 19,
+    "title": "Heart Rate and Exercise Zones",
+    "category": "Cardiovascular Fitness",
+    "content": "Heart rate is the number of heartbeats per minute. A commonly used rough estimate of maximum heart rate is 220 minus age; the American Heart Association presents age-based target zones as general guides, not measured personal limits. Medication, health conditions, fitness, temperature, and other factors can change an individual's response. Use perceived effort and professional guidance where appropriate; do not treat a formula as a diagnostic test or a required target.",
+    "source": "https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/target-heart-rates"
+  },
+  {
+    "id": 20,
+    "title": "Blood Pressure: Educational Categories",
+    "category": "Safety",
+    "content": "For adults, the American Heart Association lists these categories in mm Hg: normal, systolic below 120 and diastolic below 80; elevated, systolic 120–129 and diastolic below 80; stage 1, systolic 130–139 or diastolic 80–89; stage 2, systolic at least 140 or diastolic at least 90. These are guideline categories, not a diagnosis from a single reading. Measurement technique and repeated readings matter; a qualified clinician interprets results and advises on care.",
+    "source": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
+  },
+  {
+    "id": 21,
+    "title": "Pregnancy and Exercise Safety",
+    "category": "Safety",
+    "content": "ACOG advises that many people with uncomplicated pregnancies can be physically active and describes a general goal of at least 150 minutes of moderate-intensity aerobic activity per week. Pregnancy history, complications, symptoms, and clinician advice can change what is appropriate. Avoid universal heart-rate ceilings; adjust activities that create fall, impact, overheating, or prolonged flat-on-back concerns, and ask an obstetric professional about individual limits. Stop and seek professional advice for concerning symptoms. This information does not diagnose, clear, or treat a pregnancy.",
+    "source": "https://www.acog.org/womens-health/faqs/exercise-during-pregnancy; https://www.who.int/europe/publications/i/item/9789240014886"
+  },
+  {
+    "id": 22,
+    "title": "Hydration and Fluid Needs",
+    "category": "Nutrition",
+    "content": "Water supports normal body functions and helps regulate temperature. Fluid needs vary by age, sex, pregnancy or breastfeeding status, activity, climate, and health; beverages and water-rich foods both contribute. Physical activity and hot conditions can increase fluid needs. There is no single liter target that is suitable for everyone. Follow clinician guidance for conditions that affect fluid balance, and do not use this article to treat dehydration.",
+    "source": "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html; https://medlineplus.gov/healthdefinitions/nutritiondefinitions.html"
+  },
+  {
+    "id": 23,
+    "title": "Recovery, Sleep, and Training Load",
+    "category": "Recovery",
+    "content": "Recovery includes sleep, rest, food, and changes in training load. CDC guidance lists at least seven hours of sleep for most adults ages 18–60, with different ranges for other age groups. Sleep needs and recovery vary by person. Increase training gradually, allow time to recover, and adjust activity when unusually fatigued or unwell. Persistent sleep problems, pain, or concerning symptoms are reasons to seek qualified professional advice.",
+    "source": "https://www.cdc.gov/sleep/about/index.html; https://www.who.int/europe/publications/i/item/9789240014886"
+  },
+  {
+    "id": 24,
+    "title": "Exercise Testing: Safe, Consistent Measurement",
+    "category": "Fitness Assessment",
+    "content": "A fitness test is meaningful only when the protocol is clear and repeated consistently. Record the test, equipment, units, timing, assistance, and stopping criteria. Provide a suitable warm-up and an accessible alternative. Do not ask someone to perform maximal effort when they feel unwell or have not been screened for suitability. Results estimate performance on that test; they do not diagnose disease or guarantee performance in other activities.",
+    "source": "https://www.acsm.org/education-resources/books/health-related-physical-fitness-assessment-manual; https://jamanetwork.com/journals/jama/fullarticle/337382"
+  },
+  {
+    "id": 25,
+    "title": "Cardiovascular Recovery After Activity",
+    "category": "Cardiovascular Fitness",
+    "content": "Heart-rate recovery describes how heart rate changes after exercise stops and depends on the test protocol, effort, measurement timing, fitness, medication, and health. A single recovery value is not a diagnosis, and published thresholds are specific to populations and procedures. If recording recovery, use the same timing and conditions each time. Stop testing for chest discomfort, faintness, unusual breathlessness, or other concerning symptoms and seek appropriate medical help.",
+    "source": "https://jamanetwork.com/journals/jama/fullarticle/337382; https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/target-heart-rates"
+  }
+]

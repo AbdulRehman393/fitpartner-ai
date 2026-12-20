@@ -1,0 +1,361 @@
+age,sex,bmi,fitness_goal,activity_level,fitness_level,equipment,workout_minutes,completed_workouts,sleep_hours,steps,recommended_workout
+67,female,18.8,maintain,extremely_active,beginner,gym,20,4,4.1,13500,Recovery-Friendly Mobility
+42,male,36.7,gain,lightly_active,beginner,none,30,4,6.7,16000,Beginner Full-Body Basics
+44,unspecified,32.5,maintain,extremely_active,advanced,none,15,6,4.4,12000,Recovery-Friendly Mobility
+57,female,23.5,gain,lightly_active,beginner,none,75,2,6.4,10500,Beginner Full-Body Basics
+34,male,39.3,maintain,sedentary,beginner,home,75,5,4.0,9500,Recovery-Friendly Mobility
+26,unspecified,19.3,maintain,moderately_active,advanced,none,15,2,9.0,2500,Balanced Strength and Conditioning
+49,female,20.7,maintain,very_active,intermediate,gym,75,4,7.9,14500,Balanced Strength and Conditioning
+51,male,25.4,lose,moderately_active,beginner,none,45,5,10.0,14000,Beginner Full-Body Basics
+45,unspecified,19.9,lose,sedentary,beginner,home,75,7,6.4,14500,Recovery-Friendly Mobility
+61,female,25.7,gain,extremely_active,intermediate,none,30,4,9.4,14500,Bodyweight Strength
+60,male,38.8,maintain,sedentary,intermediate,gym,30,5,6.3,9500,Low-Impact Aerobic and Strength
+30,unspecified,36.7,gain,lightly_active,intermediate,home,30,2,7.6,3500,Home Strength Basics
+38,female,38.3,lose,very_active,beginner,none,15,4,8.1,8000,Beginner Full-Body Basics
+48,male,30.5,maintain,extremely_active,intermediate,none,60,2,9.4,13500,Balanced Strength and Conditioning
+25,unspecified,26.1,gain,very_active,beginner,gym,15,0,5.1,17500,Beginner Full-Body Basics
+53,female,25.5,gain,extremely_active,advanced,gym,20,5,8.6,9000,Progressive Gym Strength
+69,male,39.0,lose,extremely_active,intermediate,none,75,7,5.9,3500,Recovery-Friendly Mobility
+21,unspecified,38.7,maintain,very_active,intermediate,none,60,5,6.9,17500,Balanced Strength and Conditioning
+38,female,27.5,lose,very_active,intermediate,none,20,4,9.0,2500,Balanced Cardio and Strength
+61,male,27.3,maintain,sedentary,advanced,gym,45,5,6.4,10000,Low-Impact Aerobic and Strength
+42,unspecified,33.1,lose,very_active,advanced,gym,60,3,8.6,13500,Balanced Cardio and Strength
+39,female,39.5,lose,extremely_active,advanced,gym,45,2,7.5,13500,Balanced Cardio and Strength
+38,male,29.5,maintain,lightly_active,advanced,none,60,1,9.0,2500,Low-Impact Aerobic and Strength
+63,unspecified,24.2,maintain,very_active,intermediate,home,45,3,4.9,1000,Balanced Strength and Conditioning
+59,female,24.0,lose,very_active,intermediate,none,20,2,7.7,2000,Balanced Cardio and Strength
+32,male,17.1,gain,lightly_active,intermediate,none,75,6,8.1,2000,Bodyweight Strength
+63,unspecified,27.8,maintain,extremely_active,intermediate,home,60,6,9.2,4000,Balanced Strength and Conditioning
+47,female,32.9,gain,lightly_active,intermediate,gym,45,3,5.3,7500,Progressive Gym Strength
+68,male,20.0,lose,lightly_active,advanced,gym,60,0,9.9,2000,Balanced Cardio and Strength
+58,unspecified,17.4,lose,moderately_active,intermediate,home,30,3,5.2,13000,Balanced Cardio and Strength
+39,female,36.1,gain,very_active,intermediate,home,30,3,7.4,14000,Home Strength Basics
+63,male,35.5,gain,sedentary,advanced,none,30,3,5.5,3500,Bodyweight Strength
+56,unspecified,29.3,gain,sedentary,intermediate,home,60,7,6.2,7000,Home Strength Basics
+36,female,34.3,maintain,moderately_active,beginner,gym,45,1,5.2,15500,Beginner Full-Body Basics
+57,male,19.2,gain,moderately_active,intermediate,gym,60,6,4.0,17000,Recovery-Friendly Mobility
+66,unspecified,17.9,gain,extremely_active,intermediate,gym,45,1,9.7,11000,Progressive Gym Strength
+45,female,27.6,lose,moderately_active,beginner,gym,20,4,5.0,5500,Beginner Full-Body Basics
+65,male,35.6,maintain,sedentary,beginner,none,15,1,8.7,8000,Beginner Full-Body Basics
+34,unspecified,25.7,lose,very_active,beginner,gym,60,0,4.0,9500,Recovery-Friendly Mobility
+27,female,34.8,maintain,moderately_active,advanced,home,75,3,5.5,7000,Balanced Strength and Conditioning
+56,male,18.7,gain,sedentary,intermediate,none,20,3,9.0,3500,Bodyweight Strength
+50,unspecified,27.2,maintain,sedentary,advanced,home,75,4,8.7,3000,Low-Impact Aerobic and Strength
+48,female,29.0,maintain,sedentary,advanced,none,45,4,9.5,5500,Low-Impact Aerobic and Strength
+69,male,17.3,maintain,extremely_active,advanced,none,20,2,7.8,11000,Balanced Strength and Conditioning
+38,unspecified,19.6,gain,lightly_active,advanced,none,60,4,6.4,15000,Bodyweight Strength
+29,female,19.1,maintain,lightly_active,intermediate,none,60,5,9.0,11500,Low-Impact Aerobic and Strength
+28,male,34.3,gain,moderately_active,advanced,none,45,6,7.5,1500,Bodyweight Strength
+25,unspecified,23.5,lose,moderately_active,intermediate,gym,60,2,4.9,10000,Balanced Cardio and Strength
+46,female,18.3,lose,lightly_active,beginner,gym,45,1,5.4,15500,Beginner Full-Body Basics
+38,male,25.6,maintain,extremely_active,advanced,gym,20,1,8.1,14000,Balanced Strength and Conditioning
+30,unspecified,32.8,lose,sedentary,advanced,none,45,7,6.1,13500,Balanced Cardio and Strength
+70,female,35.0,maintain,very_active,beginner,gym,45,5,6.9,6500,Beginner Full-Body Basics
+43,male,34.7,lose,lightly_active,advanced,none,60,0,9.7,4500,Balanced Cardio and Strength
+55,unspecified,37.4,lose,lightly_active,beginner,none,45,0,7.9,18000,Beginner Full-Body Basics
+62,female,34.9,maintain,moderately_active,intermediate,gym,45,1,8.7,6500,Balanced Strength and Conditioning
+33,male,23.2,maintain,lightly_active,beginner,home,45,2,9.7,2000,Beginner Full-Body Basics
+32,unspecified,29.6,maintain,sedentary,advanced,gym,15,5,8.3,2000,Low-Impact Aerobic and Strength
+56,female,17.5,maintain,very_active,intermediate,home,45,1,4.7,11500,Balanced Strength and Conditioning
+48,male,38.5,lose,moderately_active,beginner,gym,45,0,5.2,9000,Beginner Full-Body Basics
+40,unspecified,33.9,maintain,lightly_active,intermediate,home,30,6,5.3,12500,Low-Impact Aerobic and Strength
+18,female,37.8,gain,extremely_active,beginner,gym,75,2,7.2,17000,Beginner Full-Body Basics
+37,male,26.0,gain,very_active,advanced,none,45,5,9.0,5500,Bodyweight Strength
+43,unspecified,37.5,lose,moderately_active,advanced,home,20,7,8.0,12000,Balanced Cardio and Strength
+34,female,31.9,maintain,extremely_active,advanced,home,75,3,5.6,11500,Balanced Strength and Conditioning
+46,male,17.1,maintain,very_active,beginner,none,15,5,9.4,2500,Beginner Full-Body Basics
+18,unspecified,18.6,gain,lightly_active,beginner,home,45,3,4.3,5500,Recovery-Friendly Mobility
+34,female,21.0,lose,extremely_active,advanced,gym,30,7,9.8,7500,Balanced Cardio and Strength
+25,male,30.5,maintain,moderately_active,intermediate,gym,20,4,5.2,12000,Balanced Strength and Conditioning
+60,unspecified,21.9,gain,lightly_active,beginner,gym,15,7,5.2,10000,Beginner Full-Body Basics
+30,female,21.3,maintain,lightly_active,intermediate,gym,30,0,6.1,17500,Low-Impact Aerobic and Strength
+45,male,27.1,gain,extremely_active,beginner,home,30,1,7.5,11500,Beginner Full-Body Basics
+46,unspecified,34.0,lose,very_active,advanced,none,75,2,4.5,17000,Recovery-Friendly Mobility
+46,female,40.0,maintain,moderately_active,beginner,gym,75,6,6.5,11500,Beginner Full-Body Basics
+51,male,32.0,lose,extremely_active,beginner,gym,45,6,9.2,2000,Beginner Full-Body Basics
+39,unspecified,30.9,maintain,very_active,intermediate,gym,60,7,7.8,7500,Balanced Strength and Conditioning
+30,female,26.8,maintain,moderately_active,advanced,gym,45,4,6.1,18000,Balanced Strength and Conditioning
+41,male,24.4,gain,very_active,beginner,none,75,5,8.2,14500,Beginner Full-Body Basics
+54,unspecified,35.2,maintain,sedentary,intermediate,none,30,5,7.9,9000,Low-Impact Aerobic and Strength
+46,female,36.5,gain,sedentary,advanced,home,60,4,5.0,8500,Home Strength Basics
+41,male,38.8,gain,sedentary,beginner,none,60,5,6.8,14000,Beginner Full-Body Basics
+53,unspecified,20.0,lose,moderately_active,intermediate,none,45,0,9.2,12500,Balanced Cardio and Strength
+39,female,21.9,gain,moderately_active,beginner,home,15,1,9.8,6500,Beginner Full-Body Basics
+27,male,35.2,gain,extremely_active,beginner,gym,60,6,9.8,5000,Beginner Full-Body Basics
+46,unspecified,36.0,maintain,very_active,advanced,none,75,7,4.2,15500,Recovery-Friendly Mobility
+65,female,28.8,gain,moderately_active,beginner,none,15,6,5.6,11500,Beginner Full-Body Basics
+25,male,37.1,gain,very_active,intermediate,gym,45,7,9.3,1000,Progressive Gym Strength
+32,unspecified,37.2,gain,extremely_active,intermediate,home,45,5,4.6,14500,Recovery-Friendly Mobility
+43,female,28.4,maintain,extremely_active,intermediate,gym,30,6,6.8,15000,Balanced Strength and Conditioning
+65,male,30.7,maintain,very_active,beginner,none,20,0,4.7,1000,Beginner Full-Body Basics
+33,unspecified,28.1,lose,sedentary,advanced,none,60,1,8.1,9000,Balanced Cardio and Strength
+32,female,36.7,maintain,extremely_active,beginner,none,45,3,6.8,16500,Beginner Full-Body Basics
+24,male,36.4,lose,very_active,advanced,gym,45,7,4.6,10000,Recovery-Friendly Mobility
+28,unspecified,34.3,gain,moderately_active,intermediate,none,60,4,7.1,2000,Bodyweight Strength
+61,female,35.3,lose,lightly_active,intermediate,gym,30,4,5.9,14000,Balanced Cardio and Strength
+57,male,32.4,lose,moderately_active,intermediate,gym,15,3,5.3,1000,Balanced Cardio and Strength
+28,unspecified,27.6,gain,sedentary,beginner,home,15,6,7.5,10000,Beginner Full-Body Basics
+58,female,17.4,lose,lightly_active,beginner,home,60,4,9.3,14000,Beginner Full-Body Basics
+28,male,18.8,lose,lightly_active,advanced,home,20,7,5.6,15000,Balanced Cardio and Strength
+54,unspecified,32.3,maintain,moderately_active,beginner,home,45,2,7.2,16000,Beginner Full-Body Basics
+36,female,17.5,maintain,sedentary,intermediate,none,30,3,8.4,9000,Low-Impact Aerobic and Strength
+56,male,29.9,lose,sedentary,advanced,home,20,3,4.8,18000,Balanced Cardio and Strength
+22,unspecified,30.3,gain,moderately_active,advanced,gym,15,5,9.7,11000,Progressive Gym Strength
+27,female,24.9,gain,moderately_active,beginner,gym,60,1,8.5,17500,Beginner Full-Body Basics
+56,male,20.3,lose,extremely_active,beginner,gym,30,4,9.2,14000,Beginner Full-Body Basics
+21,unspecified,20.3,maintain,very_active,advanced,gym,15,1,7.1,1000,Balanced Strength and Conditioning
+32,female,18.8,lose,very_active,advanced,gym,30,1,9.4,10000,Balanced Cardio and Strength
+55,male,21.3,gain,very_active,advanced,gym,20,1,5.0,6000,Progressive Gym Strength
+48,unspecified,36.4,gain,moderately_active,intermediate,home,75,4,7.3,1500,Home Strength Basics
+43,female,33.1,maintain,lightly_active,beginner,gym,75,0,9.8,3000,Beginner Full-Body Basics
+21,male,34.9,gain,sedentary,intermediate,home,15,4,5.0,13500,Home Strength Basics
+62,unspecified,38.1,maintain,sedentary,intermediate,gym,15,4,8.4,2500,Low-Impact Aerobic and Strength
+24,female,20.2,gain,extremely_active,intermediate,none,45,1,8.2,4000,Bodyweight Strength
+65,male,23.8,maintain,extremely_active,intermediate,gym,15,6,6.2,14500,Balanced Strength and Conditioning
+20,unspecified,37.4,maintain,sedentary,advanced,gym,15,3,6.8,3000,Low-Impact Aerobic and Strength
+60,female,34.7,maintain,lightly_active,intermediate,none,75,1,8.9,15500,Low-Impact Aerobic and Strength
+48,male,37.0,maintain,sedentary,beginner,home,75,7,7.0,14000,Recovery-Friendly Mobility
+66,unspecified,39.2,maintain,very_active,advanced,gym,60,6,6.2,12500,Balanced Strength and Conditioning
+33,female,32.5,gain,extremely_active,advanced,none,75,6,5.7,9000,Bodyweight Strength
+35,male,39.2,maintain,extremely_active,intermediate,none,45,5,9.5,5000,Balanced Strength and Conditioning
+24,unspecified,26.0,gain,lightly_active,advanced,gym,60,3,7.0,7500,Progressive Gym Strength
+39,female,18.8,maintain,very_active,intermediate,none,60,7,4.6,16500,Recovery-Friendly Mobility
+37,male,32.3,gain,lightly_active,intermediate,none,60,5,4.8,15500,Bodyweight Strength
+50,unspecified,19.2,lose,lightly_active,beginner,gym,15,0,4.5,5500,Recovery-Friendly Mobility
+43,female,20.0,gain,very_active,intermediate,none,15,5,4.5,3000,Recovery-Friendly Mobility
+19,male,35.1,gain,very_active,beginner,home,30,2,8.1,6000,Beginner Full-Body Basics
+22,unspecified,30.1,gain,very_active,advanced,none,20,2,7.5,3000,Bodyweight Strength
+49,female,27.7,lose,sedentary,intermediate,home,60,7,7.0,5000,Balanced Cardio and Strength
+18,male,35.2,gain,extremely_active,intermediate,home,15,0,5.1,13000,Home Strength Basics
+69,unspecified,29.1,maintain,moderately_active,intermediate,gym,15,2,5.2,11500,Balanced Strength and Conditioning
+62,female,29.5,gain,moderately_active,advanced,none,45,3,7.9,7500,Bodyweight Strength
+68,male,33.5,lose,moderately_active,beginner,none,20,6,5.4,4000,Beginner Full-Body Basics
+27,unspecified,36.6,maintain,lightly_active,intermediate,gym,15,0,5.6,13000,Low-Impact Aerobic and Strength
+26,female,20.4,gain,lightly_active,beginner,home,45,7,8.4,15500,Beginner Full-Body Basics
+20,male,18.7,gain,sedentary,intermediate,gym,60,1,6.4,4000,Progressive Gym Strength
+36,unspecified,37.5,maintain,moderately_active,beginner,none,15,4,4.1,6000,Recovery-Friendly Mobility
+33,female,18.7,maintain,extremely_active,advanced,gym,15,7,10.0,1000,Balanced Strength and Conditioning
+31,male,36.2,maintain,moderately_active,beginner,home,30,2,6.7,17500,Beginner Full-Body Basics
+59,unspecified,21.5,lose,very_active,intermediate,gym,15,1,9.4,14000,Balanced Cardio and Strength
+57,female,17.7,gain,sedentary,advanced,home,75,3,4.4,14500,Recovery-Friendly Mobility
+20,male,30.6,gain,moderately_active,advanced,home,30,4,5.3,11000,Home Strength Basics
+29,unspecified,17.3,maintain,extremely_active,advanced,home,15,2,5.1,3000,Balanced Strength and Conditioning
+67,female,36.0,lose,sedentary,beginner,none,60,7,4.9,7500,Beginner Full-Body Basics
+67,male,32.2,lose,very_active,advanced,home,75,3,7.3,11500,Balanced Cardio and Strength
+25,unspecified,29.2,lose,very_active,intermediate,gym,15,3,8.3,10000,Balanced Cardio and Strength
+68,female,18.7,maintain,moderately_active,intermediate,none,60,2,8.5,4500,Balanced Strength and Conditioning
+43,male,30.2,gain,lightly_active,intermediate,gym,45,3,5.4,15500,Progressive Gym Strength
+68,unspecified,33.1,gain,lightly_active,advanced,home,45,7,6.5,3000,Home Strength Basics
+61,female,31.0,maintain,very_active,intermediate,gym,15,1,5.5,5500,Balanced Strength and Conditioning
+20,male,21.2,lose,extremely_active,advanced,none,20,3,9.1,5000,Balanced Cardio and Strength
+34,unspecified,19.9,maintain,very_active,beginner,none,30,4,6.7,6000,Beginner Full-Body Basics
+52,female,20.6,maintain,sedentary,beginner,none,20,1,8.2,5000,Beginner Full-Body Basics
+52,male,19.3,gain,very_active,advanced,none,20,6,6.1,12000,Bodyweight Strength
+61,unspecified,26.8,maintain,lightly_active,beginner,none,60,6,9.5,2000,Beginner Full-Body Basics
+33,female,28.0,gain,very_active,beginner,gym,60,6,10.0,4500,Beginner Full-Body Basics
+31,male,37.3,maintain,very_active,advanced,none,15,5,8.8,10000,Balanced Strength and Conditioning
+42,unspecified,26.3,lose,lightly_active,advanced,home,75,2,7.9,15000,Balanced Cardio and Strength
+51,female,29.0,lose,lightly_active,intermediate,none,60,6,6.1,5500,Balanced Cardio and Strength
+31,male,30.7,gain,lightly_active,intermediate,home,30,1,7.5,15000,Home Strength Basics
+46,unspecified,33.5,maintain,lightly_active,advanced,home,20,3,9.2,5000,Low-Impact Aerobic and Strength
+48,female,24.5,gain,very_active,advanced,home,30,3,7.4,13000,Home Strength Basics
+51,male,19.5,lose,sedentary,intermediate,home,20,4,7.0,10500,Balanced Cardio and Strength
+23,unspecified,34.7,gain,sedentary,beginner,none,45,5,4.6,6000,Recovery-Friendly Mobility
+47,female,37.5,lose,sedentary,beginner,home,30,4,6.1,5000,Beginner Full-Body Basics
+60,male,32.2,lose,very_active,intermediate,home,30,3,6.6,14000,Balanced Cardio and Strength
+60,unspecified,31.0,gain,moderately_active,intermediate,home,75,0,7.3,5000,Home Strength Basics
+57,female,39.6,lose,sedentary,advanced,gym,15,0,7.2,7000,Balanced Cardio and Strength
+42,male,34.5,gain,sedentary,advanced,gym,60,7,6.5,11500,Progressive Gym Strength
+65,unspecified,39.0,gain,moderately_active,beginner,home,15,2,8.8,2500,Beginner Full-Body Basics
+66,female,27.0,gain,very_active,intermediate,home,45,2,8.9,11500,Home Strength Basics
+69,male,30.3,maintain,lightly_active,advanced,gym,45,6,10.0,8500,Low-Impact Aerobic and Strength
+64,unspecified,22.5,gain,extremely_active,intermediate,gym,75,6,7.4,7500,Progressive Gym Strength
+55,female,34.7,maintain,moderately_active,advanced,gym,20,4,9.0,11000,Balanced Strength and Conditioning
+52,male,17.6,gain,sedentary,intermediate,gym,20,7,8.6,8000,Progressive Gym Strength
+28,unspecified,39.0,gain,sedentary,beginner,gym,45,5,4.6,16000,Recovery-Friendly Mobility
+68,female,18.9,lose,moderately_active,advanced,home,60,4,7.8,12000,Balanced Cardio and Strength
+44,male,37.1,lose,lightly_active,intermediate,none,20,3,5.9,10000,Balanced Cardio and Strength
+60,unspecified,39.4,lose,very_active,beginner,home,30,7,8.3,8500,Beginner Full-Body Basics
+41,female,38.0,maintain,sedentary,beginner,gym,20,3,7.3,3500,Beginner Full-Body Basics
+38,male,25.7,lose,moderately_active,intermediate,gym,30,1,7.8,11500,Balanced Cardio and Strength
+23,unspecified,28.6,lose,moderately_active,advanced,home,15,5,4.6,4500,Recovery-Friendly Mobility
+41,female,23.1,maintain,moderately_active,intermediate,home,60,7,4.2,2500,Recovery-Friendly Mobility
+27,male,31.8,gain,very_active,beginner,home,45,1,8.4,16000,Beginner Full-Body Basics
+49,unspecified,32.5,maintain,extremely_active,intermediate,gym,30,5,5.4,15000,Balanced Strength and Conditioning
+21,female,24.1,gain,sedentary,beginner,gym,60,7,9.3,5500,Beginner Full-Body Basics
+33,male,27.6,lose,extremely_active,intermediate,none,15,2,6.4,10000,Balanced Cardio and Strength
+20,unspecified,37.0,gain,sedentary,beginner,home,20,2,8.7,15000,Beginner Full-Body Basics
+60,female,24.0,lose,moderately_active,intermediate,none,30,5,4.1,11500,Recovery-Friendly Mobility
+30,male,31.3,lose,lightly_active,intermediate,gym,60,0,8.3,11500,Balanced Cardio and Strength
+24,unspecified,28.5,gain,moderately_active,intermediate,none,20,5,8.2,6500,Bodyweight Strength
+34,female,17.5,lose,extremely_active,beginner,home,60,7,7.8,2000,Beginner Full-Body Basics
+59,male,32.0,lose,sedentary,advanced,gym,15,1,7.8,9500,Balanced Cardio and Strength
+64,unspecified,37.2,gain,lightly_active,intermediate,home,20,0,8.4,12500,Home Strength Basics
+70,female,21.7,gain,very_active,advanced,gym,45,6,9.7,7000,Progressive Gym Strength
+68,male,36.0,lose,moderately_active,advanced,gym,60,2,4.3,18000,Recovery-Friendly Mobility
+25,unspecified,17.7,gain,extremely_active,advanced,home,45,2,9.3,8000,Home Strength Basics
+47,female,26.4,lose,moderately_active,beginner,none,60,7,9.0,11000,Beginner Full-Body Basics
+67,male,37.9,gain,very_active,beginner,home,60,1,8.3,1000,Beginner Full-Body Basics
+66,unspecified,36.5,gain,lightly_active,advanced,none,15,1,9.6,1000,Bodyweight Strength
+46,female,18.5,gain,sedentary,intermediate,home,30,4,6.3,2000,Home Strength Basics
+43,male,39.0,lose,lightly_active,beginner,home,45,0,6.7,14500,Beginner Full-Body Basics
+62,unspecified,29.5,lose,sedentary,advanced,home,75,7,9.6,3000,Recovery-Friendly Mobility
+61,female,39.8,gain,moderately_active,advanced,gym,60,1,4.4,4000,Recovery-Friendly Mobility
+46,male,39.9,maintain,lightly_active,beginner,gym,20,1,9.3,8500,Beginner Full-Body Basics
+30,unspecified,31.0,gain,lightly_active,advanced,home,45,5,7.6,9000,Home Strength Basics
+59,female,26.4,maintain,moderately_active,beginner,none,20,0,5.1,17000,Beginner Full-Body Basics
+42,male,38.1,maintain,sedentary,intermediate,none,30,2,5.1,13500,Low-Impact Aerobic and Strength
+20,unspecified,27.7,maintain,very_active,beginner,gym,45,4,7.0,16500,Beginner Full-Body Basics
+47,female,30.0,maintain,extremely_active,intermediate,home,20,4,9.3,1500,Balanced Strength and Conditioning
+51,male,30.3,lose,sedentary,intermediate,gym,75,3,7.6,10000,Balanced Cardio and Strength
+26,unspecified,27.2,maintain,very_active,intermediate,home,15,5,8.6,5500,Balanced Strength and Conditioning
+61,female,35.0,gain,moderately_active,beginner,gym,15,6,9.0,11500,Beginner Full-Body Basics
+40,male,23.1,maintain,sedentary,beginner,gym,30,2,8.0,18000,Beginner Full-Body Basics
+25,unspecified,25.9,gain,sedentary,advanced,gym,20,2,9.8,1500,Progressive Gym Strength
+37,female,39.3,gain,sedentary,intermediate,none,75,2,5.5,16000,Bodyweight Strength
+34,male,35.0,maintain,lightly_active,intermediate,home,30,1,5.6,8000,Low-Impact Aerobic and Strength
+67,unspecified,32.0,lose,sedentary,intermediate,gym,30,4,4.8,6500,Balanced Cardio and Strength
+47,female,24.7,lose,sedentary,beginner,none,20,2,7.3,10000,Beginner Full-Body Basics
+42,male,27.2,gain,very_active,intermediate,none,60,5,6.5,2000,Bodyweight Strength
+48,unspecified,21.9,gain,lightly_active,intermediate,gym,45,7,6.8,4500,Progressive Gym Strength
+36,female,39.3,gain,lightly_active,beginner,none,30,6,7.1,5000,Beginner Full-Body Basics
+25,male,21.9,lose,extremely_active,intermediate,gym,20,0,9.6,5500,Balanced Cardio and Strength
+65,unspecified,39.0,gain,moderately_active,beginner,none,15,6,6.1,5000,Beginner Full-Body Basics
+18,female,19.7,lose,very_active,beginner,none,20,7,9.8,9000,Beginner Full-Body Basics
+39,male,21.3,maintain,very_active,beginner,home,20,1,9.9,1000,Beginner Full-Body Basics
+41,unspecified,22.6,maintain,very_active,advanced,home,20,6,7.8,4000,Balanced Strength and Conditioning
+33,female,24.6,lose,moderately_active,beginner,home,30,1,7.7,14000,Beginner Full-Body Basics
+49,male,25.5,lose,moderately_active,intermediate,none,15,2,6.0,16000,Balanced Cardio and Strength
+26,unspecified,30.4,lose,sedentary,beginner,gym,75,0,5.3,11000,Beginner Full-Body Basics
+45,female,22.4,gain,very_active,advanced,home,20,1,8.2,1500,Home Strength Basics
+22,male,26.9,maintain,lightly_active,beginner,home,60,6,9.0,6500,Beginner Full-Body Basics
+67,unspecified,23.4,lose,extremely_active,beginner,none,30,0,7.0,16500,Beginner Full-Body Basics
+21,female,21.5,gain,extremely_active,advanced,gym,20,4,9.5,3000,Progressive Gym Strength
+46,male,29.0,lose,moderately_active,advanced,gym,75,4,4.8,9500,Balanced Cardio and Strength
+49,unspecified,23.9,maintain,lightly_active,intermediate,home,60,5,9.0,14500,Low-Impact Aerobic and Strength
+63,female,33.3,lose,lightly_active,intermediate,home,30,3,5.1,10000,Balanced Cardio and Strength
+59,male,19.0,gain,moderately_active,intermediate,home,15,0,8.1,8500,Home Strength Basics
+50,unspecified,20.8,gain,extremely_active,beginner,none,60,6,4.5,11000,Recovery-Friendly Mobility
+44,female,30.3,gain,very_active,intermediate,gym,60,3,7.0,3000,Progressive Gym Strength
+25,male,26.9,lose,lightly_active,intermediate,home,20,0,5.5,5500,Balanced Cardio and Strength
+34,unspecified,32.1,lose,lightly_active,advanced,gym,60,1,8.8,9500,Balanced Cardio and Strength
+59,female,28.5,lose,very_active,intermediate,home,30,0,9.2,6500,Balanced Cardio and Strength
+39,male,27.8,lose,extremely_active,advanced,none,60,6,5.9,8000,Balanced Cardio and Strength
+21,unspecified,31.0,lose,sedentary,beginner,home,45,7,6.7,1500,Beginner Full-Body Basics
+48,female,19.4,gain,extremely_active,beginner,none,60,4,9.5,5000,Beginner Full-Body Basics
+38,male,19.6,lose,lightly_active,beginner,gym,75,6,7.2,3500,Beginner Full-Body Basics
+56,unspecified,19.2,lose,moderately_active,beginner,gym,75,4,5.6,12000,Beginner Full-Body Basics
+43,female,21.9,maintain,moderately_active,advanced,gym,60,2,7.6,15000,Balanced Strength and Conditioning
+39,male,30.9,gain,lightly_active,beginner,gym,30,1,5.7,1500,Beginner Full-Body Basics
+65,unspecified,31.7,maintain,extremely_active,beginner,home,75,6,6.7,13500,Beginner Full-Body Basics
+38,female,25.5,maintain,lightly_active,beginner,gym,45,1,5.5,16000,Beginner Full-Body Basics
+29,male,35.3,maintain,lightly_active,intermediate,gym,30,0,8.8,2000,Low-Impact Aerobic and Strength
+54,unspecified,30.8,lose,very_active,beginner,none,15,7,7.5,8500,Beginner Full-Body Basics
+70,female,19.2,gain,extremely_active,advanced,none,75,7,8.7,6500,Recovery-Friendly Mobility
+55,male,26.2,gain,lightly_active,advanced,gym,75,3,4.3,10500,Recovery-Friendly Mobility
+66,unspecified,25.9,lose,sedentary,advanced,none,30,4,6.7,14500,Balanced Cardio and Strength
+70,female,23.8,lose,lightly_active,advanced,none,45,5,6.5,14000,Balanced Cardio and Strength
+34,male,36.9,lose,lightly_active,beginner,none,45,7,4.1,4500,Recovery-Friendly Mobility
+21,unspecified,28.5,lose,very_active,intermediate,home,15,7,8.2,9500,Balanced Cardio and Strength
+18,female,28.6,gain,sedentary,beginner,none,15,6,4.2,1000,Recovery-Friendly Mobility
+62,male,29.3,maintain,moderately_active,intermediate,none,60,5,4.1,15500,Recovery-Friendly Mobility
+57,unspecified,21.2,gain,moderately_active,beginner,home,20,6,8.7,7500,Beginner Full-Body Basics
+54,female,25.2,lose,extremely_active,beginner,none,15,0,7.3,10000,Beginner Full-Body Basics
+59,male,35.8,maintain,very_active,advanced,gym,15,3,7.2,6500,Balanced Strength and Conditioning
+66,unspecified,18.2,lose,sedentary,beginner,gym,75,7,6.9,7500,Recovery-Friendly Mobility
+32,female,21.7,lose,lightly_active,intermediate,home,45,2,5.6,8000,Balanced Cardio and Strength
+40,male,36.6,maintain,lightly_active,advanced,none,15,3,4.4,8500,Recovery-Friendly Mobility
+58,unspecified,27.1,gain,sedentary,beginner,gym,45,0,9.9,3500,Beginner Full-Body Basics
+42,female,19.6,maintain,sedentary,beginner,none,45,2,6.8,12500,Beginner Full-Body Basics
+30,male,24.8,lose,sedentary,intermediate,none,30,2,7.0,1500,Balanced Cardio and Strength
+59,unspecified,21.5,maintain,lightly_active,beginner,none,60,7,7.1,8000,Beginner Full-Body Basics
+60,female,36.6,maintain,lightly_active,intermediate,none,30,2,7.0,2500,Low-Impact Aerobic and Strength
+24,male,32.0,lose,sedentary,intermediate,none,75,4,4.1,9000,Recovery-Friendly Mobility
+41,unspecified,23.4,lose,lightly_active,intermediate,gym,45,5,5.8,14500,Balanced Cardio and Strength
+30,female,29.1,lose,moderately_active,advanced,none,75,6,8.7,1000,Balanced Cardio and Strength
+47,male,19.3,maintain,moderately_active,advanced,home,60,7,8.9,15500,Balanced Strength and Conditioning
+43,unspecified,21.4,gain,sedentary,intermediate,none,15,2,7.3,12500,Bodyweight Strength
+54,female,27.9,gain,very_active,intermediate,gym,30,3,4.6,9000,Recovery-Friendly Mobility
+61,male,40.0,gain,sedentary,advanced,none,60,4,5.9,2500,Bodyweight Strength
+37,unspecified,21.9,maintain,extremely_active,intermediate,none,15,1,4.2,5000,Recovery-Friendly Mobility
+23,female,24.8,lose,moderately_active,beginner,home,45,6,4.8,7000,Beginner Full-Body Basics
+68,male,39.7,lose,moderately_active,advanced,none,75,7,9.6,12500,Recovery-Friendly Mobility
+64,unspecified,26.7,maintain,lightly_active,beginner,home,15,0,6.3,9000,Beginner Full-Body Basics
+63,female,21.2,lose,extremely_active,intermediate,home,45,2,7.8,1000,Balanced Cardio and Strength
+38,male,17.4,maintain,moderately_active,beginner,home,75,7,4.0,6000,Recovery-Friendly Mobility
+23,unspecified,24.8,gain,sedentary,beginner,home,45,6,8.3,7500,Beginner Full-Body Basics
+31,female,34.3,lose,very_active,beginner,gym,30,1,9.2,16500,Beginner Full-Body Basics
+56,male,23.0,maintain,lightly_active,advanced,gym,20,3,7.0,9000,Low-Impact Aerobic and Strength
+68,unspecified,25.7,gain,sedentary,advanced,none,60,1,4.7,11000,Bodyweight Strength
+66,female,23.0,lose,extremely_active,advanced,home,30,2,8.7,3500,Balanced Cardio and Strength
+26,male,34.0,maintain,sedentary,beginner,home,30,1,4.3,1000,Recovery-Friendly Mobility
+47,unspecified,25.6,lose,extremely_active,beginner,home,60,0,6.0,16000,Beginner Full-Body Basics
+67,female,37.6,gain,lightly_active,advanced,gym,60,1,7.9,9500,Progressive Gym Strength
+20,male,18.5,maintain,sedentary,advanced,home,75,1,4.8,12500,Low-Impact Aerobic and Strength
+36,unspecified,24.9,lose,extremely_active,intermediate,gym,20,7,5.7,7500,Balanced Cardio and Strength
+55,female,25.1,maintain,very_active,beginner,gym,45,7,8.4,13000,Beginner Full-Body Basics
+35,male,24.7,lose,very_active,beginner,home,60,3,6.2,17500,Beginner Full-Body Basics
+25,unspecified,22.5,maintain,extremely_active,beginner,none,20,5,7.3,12000,Beginner Full-Body Basics
+33,female,33.1,gain,moderately_active,advanced,gym,30,1,6.0,3000,Progressive Gym Strength
+34,male,18.1,lose,extremely_active,intermediate,gym,30,0,9.1,5500,Balanced Cardio and Strength
+62,unspecified,24.3,lose,very_active,intermediate,none,20,6,7.3,10500,Balanced Cardio and Strength
+39,female,18.4,lose,moderately_active,intermediate,home,60,4,6.7,17500,Balanced Cardio and Strength
+65,male,24.5,gain,moderately_active,intermediate,gym,30,6,6.3,10000,Progressive Gym Strength
+43,unspecified,26.2,lose,lightly_active,beginner,none,30,0,4.4,4500,Recovery-Friendly Mobility
+44,female,34.3,gain,very_active,intermediate,home,75,5,7.7,16000,Home Strength Basics
+46,male,33.6,maintain,extremely_active,advanced,none,45,6,7.7,6500,Balanced Strength and Conditioning
+69,unspecified,17.4,lose,very_active,advanced,home,60,4,6.9,8000,Balanced Cardio and Strength
+53,female,20.5,gain,extremely_active,intermediate,gym,30,2,8.1,4500,Progressive Gym Strength
+24,male,23.7,maintain,lightly_active,advanced,none,15,6,4.0,11000,Recovery-Friendly Mobility
+37,unspecified,34.5,maintain,sedentary,intermediate,home,45,2,5.2,11000,Low-Impact Aerobic and Strength
+66,female,22.3,lose,sedentary,advanced,home,20,7,4.0,5500,Recovery-Friendly Mobility
+38,male,34.8,gain,very_active,intermediate,none,30,5,7.2,1500,Bodyweight Strength
+47,unspecified,35.0,maintain,lightly_active,advanced,home,75,1,9.9,4000,Low-Impact Aerobic and Strength
+32,female,27.7,lose,extremely_active,advanced,home,75,0,8.1,13500,Balanced Cardio and Strength
+40,male,34.9,lose,extremely_active,beginner,none,45,7,4.0,5500,Recovery-Friendly Mobility
+43,unspecified,19.5,lose,extremely_active,advanced,home,20,6,8.6,3000,Balanced Cardio and Strength
+23,female,36.7,maintain,very_active,beginner,home,30,2,9.5,14000,Beginner Full-Body Basics
+60,male,22.1,gain,moderately_active,advanced,home,15,6,5.9,12000,Home Strength Basics
+37,unspecified,39.2,gain,lightly_active,advanced,home,30,7,7.8,9500,Home Strength Basics
+18,female,28.2,maintain,extremely_active,advanced,gym,75,1,6.5,18000,Balanced Strength and Conditioning
+22,male,24.6,maintain,moderately_active,beginner,none,20,6,7.9,1500,Beginner Full-Body Basics
+66,unspecified,30.4,lose,sedentary,intermediate,gym,60,2,9.9,12500,Balanced Cardio and Strength
+58,female,18.3,gain,very_active,beginner,none,75,2,7.8,11500,Beginner Full-Body Basics
+34,male,32.9,lose,extremely_active,intermediate,none,15,2,8.5,7000,Balanced Cardio and Strength
+22,unspecified,20.0,gain,moderately_active,intermediate,none,20,6,4.1,6500,Recovery-Friendly Mobility
+45,female,32.9,maintain,very_active,beginner,home,45,1,5.2,15500,Beginner Full-Body Basics
+29,male,35.6,lose,lightly_active,advanced,none,30,2,6.4,11500,Balanced Cardio and Strength
+50,unspecified,25.5,lose,sedentary,beginner,none,60,7,6.2,6000,Beginner Full-Body Basics
+22,female,21.9,lose,extremely_active,intermediate,home,15,7,5.0,11000,Balanced Cardio and Strength
+34,male,33.1,maintain,sedentary,advanced,home,15,5,5.9,3000,Low-Impact Aerobic and Strength
+49,unspecified,39.6,gain,extremely_active,advanced,home,45,7,5.1,2000,Home Strength Basics
+22,female,20.9,maintain,moderately_active,intermediate,home,15,2,7.0,11000,Balanced Strength and Conditioning
+39,male,26.7,lose,moderately_active,advanced,gym,60,3,5.0,1000,Balanced Cardio and Strength
+27,unspecified,30.5,lose,very_active,advanced,none,45,3,4.4,1500,Recovery-Friendly Mobility
+19,female,18.5,maintain,sedentary,advanced,none,75,1,4.7,14000,Low-Impact Aerobic and Strength
+49,male,22.2,lose,extremely_active,advanced,none,15,6,6.6,2000,Balanced Cardio and Strength
+26,unspecified,27.4,lose,very_active,beginner,home,60,6,7.2,18000,Beginner Full-Body Basics
+43,female,22.2,maintain,extremely_active,beginner,gym,30,3,8.0,5000,Beginner Full-Body Basics
+50,male,27.6,gain,extremely_active,advanced,gym,20,4,5.6,4000,Progressive Gym Strength
+28,unspecified,21.1,maintain,extremely_active,beginner,gym,30,1,8.9,10500,Beginner Full-Body Basics
+70,female,21.8,maintain,extremely_active,beginner,home,20,3,8.0,6500,Beginner Full-Body Basics
+51,male,17.7,maintain,very_active,advanced,home,75,0,4.2,17500,Recovery-Friendly Mobility
+38,unspecified,32.4,gain,very_active,advanced,gym,45,7,8.9,12000,Progressive Gym Strength
+68,female,20.2,gain,moderately_active,beginner,none,75,1,6.9,9500,Beginner Full-Body Basics
+57,male,27.3,lose,moderately_active,advanced,none,20,3,5.3,4000,Balanced Cardio and Strength
+32,unspecified,29.7,gain,very_active,beginner,none,30,6,4.7,5000,Beginner Full-Body Basics
+37,female,38.4,maintain,sedentary,intermediate,home,15,6,7.3,13000,Low-Impact Aerobic and Strength
+59,male,26.4,lose,moderately_active,beginner,home,45,0,7.1,7500,Beginner Full-Body Basics
+62,unspecified,37.8,gain,sedentary,advanced,home,60,5,6.5,5500,Home Strength Basics
+37,female,25.0,gain,lightly_active,beginner,gym,45,5,9.9,5500,Beginner Full-Body Basics
+64,male,35.0,maintain,moderately_active,advanced,none,75,4,4.6,4000,Recovery-Friendly Mobility
+60,unspecified,31.4,lose,lightly_active,intermediate,none,75,3,5.9,8500,Balanced Cardio and Strength
+62,female,23.8,lose,sedentary,intermediate,home,20,4,5.4,5000,Balanced Cardio and Strength
+48,male,20.6,gain,extremely_active,beginner,home,15,0,4.1,10500,Recovery-Friendly Mobility
+43,unspecified,33.3,lose,sedentary,beginner,gym,30,0,4.9,17500,Beginner Full-Body Basics
+67,female,23.3,gain,very_active,beginner,gym,20,3,5.0,13500,Beginner Full-Body Basics
+60,male,19.1,gain,moderately_active,beginner,gym,75,7,7.6,2500,Recovery-Friendly Mobility
+41,unspecified,30.3,gain,lightly_active,intermediate,none,45,2,6.0,14500,Bodyweight Strength
+40,female,17.6,maintain,sedentary,advanced,none,30,2,7.6,5000,Low-Impact Aerobic and Strength
+32,male,28.5,gain,very_active,advanced,home,30,1,5.3,7000,Home Strength Basics
+63,unspecified,19.3,lose,lightly_active,advanced,gym,20,6,6.2,8000,Balanced Cardio and Strength
