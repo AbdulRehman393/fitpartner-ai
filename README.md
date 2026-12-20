@@ -1,56 +1,166 @@
+Copy the following into your GitHub `README.md` file:
+
+```markdown
 # FitPartner AI
 
-## Project structure
+FitPartner AI is a fitness education and personalization platform that helps users understand their body, nutrition, workouts, fitness tests, and progress.
 
-- `backend/` — Backend application and API
-- `frontend/` — User interface
-- `documents/` — Project documentation and resources
-- `ml/` — Machine-learning code and assets
-- `database/` — Database schema and related files
-- `tests/` — Automated tests
+It combines a **FastAPI backend**, **React/Vite frontend**, **Supabase PostgreSQL**, **pgvector**, **RAG**, **Groq AI**, and **machine-learning recommendations**.
 
-## Backend data setup
+## Features
 
-From `C:\fitpartner-ai\backend`, run the idempotent dataset seed and then build the RAG index:
+- BMI calculation with metric and imperial units
+- BMR and TDEE calorie estimation
+- Weight maintenance, loss, and gain guidance
+- Protein, carbohydrate, fat, and water recommendations
+- Waist-to-hip ratio assessment
+- Body-type education
+- Cardiovascular fitness tests
+- Flexibility tests
+- Push-up, sit-up, plank, pull-up, and squat tests
+- Heart-rate and recovery calculations
+- Blood-pressure education
+- Exercise library
+- Fitness articles
+- RAG-powered AI fitness chatbot
+- Groq AI responses
+- Workout recommendations
+- Decision-tree machine-learning recommendations
+- User profiles and progress tracking
+- Pregnancy and exercise safety guidance
 
-```powershell
-.\.venv\Scripts\python.exe .\seed_all_data.py
-.\.venv\Scripts\python.exe .\rag_ingest.py
+> **Disclaimer:** This application provides general educational information. It is not a medical diagnosis or treatment system.
+
+## Technology Stack
+
+### Frontend
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Lovable-generated interface
+
+### Backend
+
+- Python
+- FastAPI
+- Pydantic
+- Supabase Python client
+- Scikit-learn
+- Sentence Transformers
+- Groq API
+
+### Database and AI
+
+- Supabase PostgreSQL
+- Supabase Authentication
+- PostgreSQL `pgvector`
+- Retrieval-Augmented Generation
+- Groq language model
+
+## Project Structure
+
+```text
+fitpartner-ai/
+├── backend/
+│   ├── main.py
+│   ├── auth.py
+│   ├── supabase_client.py
+│   ├── rag_service.py
+│   ├── chat_service.py
+│   ├── ml_model.py
+│   ├── rag_ingest.py
+│   ├── seed_database.py
+│   └── .env
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── vite.config.ts
+├── documents/
+├── database/
+├── ml/
+└── tests/
 ```
 
-The seed reads the article and exercise JSON datasets, validates the synthetic ML CSV, and
-upserts article/exercise records by their stable IDs. RAG ingestion embeds all Supabase articles
-and replaces prior document sections only after new embeddings have been inserted successfully.
-See [backend/data/README.md](./backend/data/README.md) for dataset provenance and safety notes.
-
-## Optional background music
-
-The frontend loads `/audio/fitness-background.mp3` from
-`frontend/public/audio/fitness-background.mp3`; the included 60-second instrumental loop was
-originally synthesized for this project. Music starts only after the user presses Play; mute and
-volume preferences are stored in browser local storage. Playback pauses when the app is hidden or
-left. If the audio cannot be loaded, the controls hide silently after playback is attempted.
-
-## Account authentication
-
-Email/password registration and login use Supabase Auth through the FastAPI backend. The backend
-reads `SUPABASE_URL` and `SUPABASE_KEY` from its existing `.env`; keep these values server-side.
-Enable the Email provider in Supabase Auth. If email confirmation is enabled, new users must follow
-the emailed confirmation link before logging in.
-
-Start the backend from `C:\fitpartner-ai\backend`:
+## Backend Setup
 
 ```powershell
-.\.venv\Scripts\python.exe -m uvicorn main:app --reload
+cd backend
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
 ```
 
-The frontend defaults to `http://127.0.0.1:8000` for its API. The access token is kept in
-tab-scoped browser session storage and attached to subsequent API requests. It is cleared on sign
-out or when the tab closes; users must sign in again after the token expires. Authentication calls
-the backend even while `VITE_USE_SAMPLE_DATA` is enabled. A signed-in user's fitness assessment is
-also saved to the backend profile; other app features continue using their existing sample-data
-behavior until backend mode is enabled.
+Create a file named `backend/.env`:
 
-Before using profile sync, run `database/profile_assessment_fields.sql` in the Supabase SQL Editor.
-It adds a JSONB column used to persist the assessment's exact fitness goal, activity level, training
-experience, and pregnancy status while retaining the existing normalized profile columns.
+```env
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_KEY=your_backend_key
+GROQ_API_KEY=your_groq_api_key
+GROQ_MODEL=openai/gpt-oss-120b
+```
+
+Start the backend:
+
+```powershell
+python -m uvicorn main:app --reload
+```
+
+Open the API documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+## Frontend Setup
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+The frontend usually runs at:
+
+```text
+http://localhost:5173
+```
+
+## Database Seeding
+
+```powershell
+cd backend
+.\.venv\Scripts\Activate.ps1
+python seed_database.py
+```
+
+## RAG Embedding Ingestion
+
+```powershell
+python rag_ingest.py
+```
+
+## Security
+
+- Never commit the `.env` file.
+- Never expose Supabase secret keys in frontend code.
+- Never expose the Groq API key.
+- Use authentication for private user data.
+- Use Row Level Security for user-specific records.
+
+## Project Status
+
+The project includes:
+
+- Fitness calculations
+- Fitness assessments
+- Supabase integration
+- RAG foundation
+- Groq chatbot integration
+- Exercise and article data
+- Machine-learning workout recommendations
+
+Future improvements include expanding the dataset, improving personalization, testing, and deployment.
+```
