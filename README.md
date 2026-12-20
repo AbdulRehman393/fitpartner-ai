@@ -1,164 +1,92 @@
-```markdown
-# FitPartner AI
+<div align="center">
 
-FitPartner AI is a fitness education and personalization platform that helps users understand their body, nutrition, workouts, fitness tests, and progress.
+# 🏋️ FitPartner AI
 
-It combines a **FastAPI backend**, **React/Vite frontend**, **Supabase PostgreSQL**, **pgvector**, **RAG**, **Groq AI**, and **machine-learning recommendations**.
+**Your personal companion for smarter, more informed fitness.**
 
-## Features
+Understand your health metrics, explore workouts and nutrition, and get AI-assisted guidance—all in one place.
 
-- BMI calculation with metric and imperial units
-- BMR and TDEE calorie estimation
-- Weight maintenance, loss, and gain guidance
-- Protein, carbohydrate, fat, and water recommendations
-- Waist-to-hip ratio assessment
-- Body-type education
-- Cardiovascular fitness tests
-- Flexibility tests
-- Push-up, sit-up, plank, pull-up, and squat tests
-- Heart-rate and recovery calculations
-- Blood-pressure education
-- Exercise library
-- Fitness articles
-- RAG-powered AI fitness chatbot
-- Groq AI responses
-- Workout recommendations
-- Decision-tree machine-learning recommendations
-- User profiles and progress tracking
-- Pregnancy and exercise safety guidance
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Data-Supabase-3FCF8E?logo=supabase&logoColor=white)
 
-> **Disclaimer:** This application provides general educational information. It is not a medical diagnosis or treatment system.
+</div>
 
-## Technology Stack
+## 📸 Screenshots
 
-### Frontend
+<div align="center">
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- Lovable-generated interface
+![FitPartner AI home page](images/home_page.png)
 
-### Backend
+*The FitPartner AI home page*
 
-- Python
-- FastAPI
-- Pydantic
-- Supabase Python client
-- Scikit-learn
-- Sentence Transformers
-- Groq API
+</div>
 
-### Database and AI
+## ✨ What you can do
 
-- Supabase PostgreSQL
-- Supabase Authentication
-- PostgreSQL `pgvector`
-- Retrieval-Augmented Generation
-- Groq language model
+| Explore | Make informed choices | Stay on track |
+| --- | --- | --- |
+| Calculate BMI, BMR, TDEE, and nutrition estimates | Learn about body composition, heart health, and fitness tests | Track your profile and progress |
+| Browse exercise guidance and fitness articles | Get workout recommendations and AI-assisted answers | Find guidance for different goals and experience levels |
 
-## Project Structure
+Additional assessments cover waist-to-hip ratio, flexibility, cardiovascular fitness, and common strength exercises. Recommendations are educational starting points, not a substitute for professional advice.
 
-```text
-fitpartner-ai/
-├── backend/
-│   ├── main.py
-│   ├── auth.py
-│   ├── supabase_client.py
-│   ├── rag_service.py
-│   ├── chat_service.py
-│   ├── ml_model.py
-│   ├── rag_ingest.py
-│   ├── seed_database.py
-│   └── .env
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── vite.config.ts
-├── documents/
-├── database/
-├── ml/
-└── tests/
+> **Health disclaimer:** FitPartner AI provides general educational information, not medical diagnosis or treatment. Consult a qualified health professional for advice about your health or exercise needs.
+
+## 🧰 Technology
+
+- **Frontend:** React 19, TypeScript, TanStack Router, Vite, and Tailwind CSS
+- **API:** Python, FastAPI, and Pydantic
+- **Data and identity:** Supabase PostgreSQL and Supabase Authentication
+- **AI and recommendations:** Retrieval-Augmented Generation (RAG), pgvector, Groq, Sentence Transformers, and scikit-learn
+
+## 🚀 Run the frontend
+
+You’ll need Node.js and npm installed.
+
+```bash
+git clone https://github.com/AbdulRehman393/fitpartner-ai.git
+cd fitpartner-ai/frontend
+npm ci
+npm run dev
 ```
 
-## Backend Setup
+Open the local URL printed by Vite (typically `http://localhost:5173`).
 
-```powershell
-cd backend
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-```
+## ⚙️ Backend configuration
 
-Create a file named `backend/.env`:
+The API code and data utilities are in `backend/`. Configure the service credentials in your local `backend/.env` file:
 
 ```env
 SUPABASE_URL=your_supabase_project_url
 SUPABASE_KEY=your_backend_key
 GROQ_API_KEY=your_groq_api_key
-GROQ_MODEL=openai/gpt-oss-120b
+GROQ_MODEL=your_groq_model_name
 ```
 
-Start the backend:
+With the backend dependencies installed and configuration in place, start the API from the `backend/` directory:
 
-```powershell
+```bash
 python -m uvicorn main:app --reload
 ```
 
-Open the API documentation:
+The interactive API documentation is available at `http://127.0.0.1:8000/docs` while the server is running. To seed database content or ingest RAG documents, run `seed_database.py` or `rag_ingest.py` from `backend/` after configuring the required services.
+
+## 🗂️ Repository layout
 
 ```text
-http://127.0.0.1:8000/docs
+fitpartner-ai/
+├── backend/       # FastAPI app, AI services, and datasets
+├── database/      # Database setup scripts
+├── documents/     # Reference and ingestion documents
+├── frontend/      # React application
+├── images/        # Project screenshots
+└── tests/         # Project tests
 ```
 
-## Frontend Setup
+## 🔐 Security
 
-```powershell
-cd frontend
-npm install
-npm run dev
-```
-
-The frontend usually runs at:
-
-```text
-http://localhost:5173
-```
-
-## Database Seeding
-
-```powershell
-cd backend
-.\.venv\Scripts\Activate.ps1
-python seed_database.py
-```
-
-## RAG Embedding Ingestion
-
-```powershell
-python rag_ingest.py
-```
-
-## Security
-
-- Never commit the `.env` file.
-- Never expose Supabase secret keys in frontend code.
-- Never expose the Groq API key.
-- Use authentication for private user data.
-- Use Row Level Security for user-specific records.
-
-## Project Status
-
-The project includes:
-
-- Fitness calculations
-- Fitness assessments
-- Supabase integration
-- RAG foundation
-- Groq chatbot integration
-- Exercise and article data
-- Machine-learning workout recommendations
-
-Future improvements include expanding the dataset, improving personalization, testing, and deployment.
-```
+- Keep Supabase and Groq credentials private; never add real secrets to source control.
+- Do not expose privileged Supabase keys in frontend code.
+- Apply Row Level Security to user-specific database records.
