@@ -1,5 +1,3 @@
-Copy the following into your GitHub `README.md` file:
-
 ```markdown
 # FitPartner AI
 
